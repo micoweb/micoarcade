@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10131d">
+<title>RETROVERSE — Play the Classics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">R</span><span>RETRO<span class="brand-accent">VERSE</span><small>ARCADE CLUB</small></span></a>
+  <div class="top-right"><span class="live-dot"></span><span class="online">ARCADE ONLINE</span><button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">♫</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span>✦</span> THE NEXT-GEN RETRO ARCADE</div>
+    <h1>PLAY THE<br><em>CLASSICS.</em></h1>
+    <p>Your childhood favourites, reimagined for your phone. Pick a game, beat your best, and chase that high-score feeling.</p>
+    <a class="primary-btn" href="#games">EXPLORE GAMES <span>↘</span></a>
+  </div>
+  <div class="hero-art" aria-label="Retro arcade illustration">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="pixel-star s1">✦</div><div class="pixel-star s2">✧</div>
+    <div class="arcade-machine"><div class="machine-top"><span>RETROVERSE</span><i></i></div><div class="machine-screen"><div class="screen-glow"></div><div class="screen-title">INSERT<br><b>COIN</b></div><div class="screen-pixels">▴ ▪ ▴ ▪ ▴</div></div><div class="machine-controls"><span class="joystick"></span><span class="machine-btn b1"></span><span class="machine-btn b2"></span></div></div>
+    <div class="hero-chip chip-one">8-BIT<br><b>FOREVER</b></div><div class="hero-chip chip-two">EST. 1989</div>
+  </div>
+</section>
+<section class="stats">
+  <div><b id="gamesCount">06</b><span>ARCADE GAMES</span></div><div><b>∞</b><span>REPLAYS</span></div><div><b id="bestOverall">000</b><span>YOUR BEST</span></div>
+</section>
+<section class="games-section" id="games">
+  <div class="section-head"><div><div class="eyebrow">CHOOSE YOUR CHALLENGE</div><h2>THE ARCADE <span>LINEUP</span></h2></div><span class="section-count">01 — 06</span></div>
+  <div class="filters"><button class="filter active" data-filter="all">ALL GAMES</button><button class="filter" data-filter="puzzle">PUZZLE</button><button class="filter" data-filter="action">ACTION</button><button class="filter" data-filter="classic">CLASSICS</button></div>
+  <div class="game-grid">
+    <article class="game-card featured" data-category="puzzle classic" data-game="brick">
+      <div class="card-art brick-art"><span class="art-label">01 / PUZZLE</span><div class="brick-stack"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">BRICK<br>DROP</div><span class="art-foot">STACK IT. CLEAR IT.</span></div>
+      <div class="card-info"><div><h3>BRICK DROP</h3><p>Classic falling-block puzzle</p></div><span class="play-icon">↗</span></div>
+      <button class="card-hit" data-launch="brick" aria-label="Play Brick Drop"></button>
+    </article>
+    <article class="game-card" data-category="action classic" data-game="snake">
+      <div class="card-art snake-art"><span class="art-label">02 / CLASSIC</span><div class="snake-visual"><i></i><i></i><i></i><i></i><b>●</b></div><div class="art-big">SNAKE<br>BYTE</div><span class="art-foot">GROW. DON'T BITE.</span></div>
+      <div class="card-info"><div><h3>SNAKE BYTE</h3><p>The bigger, the trickier</p></div><span class="play-icon">↗</span></div>
+      <button class="card-hit" data-launch="snake" aria-label="Play Snake Byte"></button>
+    </article>
+    <article class="game-card" data-category="action" data-game="pong">
+      <div class="card-art pong-art"><span class="art-label">03 / ACTION</span><div class="pong-visual"><i></i><b></b><i></i><span></span></div><div class="art-big">NEON<br>PONG</div><span class="art-foot">ONE BALL. TWO PADDLES.</span></div>
+      <div class="card-info"><div><h3>NEON PONG</h3><p>Beat the arcade CPU</p></div><span class="play-icon">↗</span></div>
+      <button class="card-hit" data-launch="pong" aria-label="Play Neon Pong"></button>
+    </article>
+    <article class="game-card" data-category="action classic" data-game="breaker">
+      <div class="card-art breaker-art"><span class="art-label">04 / CLASSIC</span><div class="breaker-bricks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-big">PIXEL<br>BREAKER</div><span class="art-foot">SMASH YOUR WAY UP.</span></div>
+      <div class="card-info"><div><h3>PIXEL BREAKER</h3><p>Break every block</p></div><span class="play-icon">↗</span></div>
+      <button class="card-hit" data-launch="breaker" aria-label="Play Pixel Breaker"></button>
+    </article>
+    <article class="game-card" data-category="action" data-game="invaders">
+      <div class="card-art invader-art"><span class="art-label">05 / ACTION</span><div class="invaders">▥　▥　▥<br>▥　▥　▥<br>▾　▾　▾</div><div class="art-big">SPACE<br>RAIDERS</div><span class="art-foot">DEFEND THE GALAXY.</span></div>
+      <div class="card-info"><div><h3>SPACE RAIDERS</h3><p>Hold the line, pilot</p></div><span class="play-icon">↗</span></div>
+      <button class="card-hit" data-launch="invaders" aria-label="Play Space Raiders"></button>
+    </article>
+    <article class="game-card" data-category="puzzle" data-game="memory">
+      <div class="card-art memory-art"><span class="art-label">06 / PUZZLE</span><div class="memory-tiles"><i>?</i><i>★</i><i>?</i><i>♥</i></div><div class="art-big">PIXEL<br>PAIRS</div><span class="art-foot">MATCH THE MEMORY.</span></div>
+      <div class="card-info"><div><h3>PIXEL PAIRS</h3><p>A tiny test for your brain</p></div><span class="play-icon">↗</span></div>
+      <button class="card-hit" data-launch="memory" aria-label="Play Pixel Pairs"></button>
+    </article>
+  </div>
+</section>
+<section class="bottom-banner"><div><div class="eyebrow">OLD SCHOOL SOUL. NEW SCHOOL FEEL.</div><h2>YOUR NEXT<br><span>HIGH SCORE</span><br>STARTS HERE.</h2></div><div class="banner-sticker">NO<br>DOWNLOAD<br>NEEDED ✦</div></section>
+</main>
+<footer><a class="brand small-brand" href="#"><span class="brand-mark">R</span><span>RETRO<span class="brand-accent">VERSE</span><small>ARCADE CLUB</small></span></a><span>BUILT FOR THE LOVE OF PLAY.</span><span>© 2026 RETROVERSE</span></footer>
+
+<div class="modal" id="gameModal" aria-hidden="true">
+ <div class="game-shell">
+  <div class="game-top"><div><span class="game-live"></span><span id="modalCategory">ARCADE GAME</span></div><button id="closeGame" class="close-btn" aria-label="Close game">✕</button></div>
+  <div class="game-heading"><div><div class="eyebrow">NOW PLAYING</div><h2 id="modalTitle">BRICK DROP</h2></div><div class="score-box"><small>YOUR SCORE</small><b id="score">000</b></div></div>
+  <div class="canvas-wrap" id="canvasWrap"><canvas id="gameCanvas" width="360" height="520"></canvas><div class="game-overlay" id="gameOverlay"><div class="overlay-box"><div class="overlay-pixel">✦</div><h3 id="overlayTitle">READY PLAYER?</h3><p id="overlayText">Tap start and chase your high score.</p><button id="startGame" class="primary-btn">START GAME <span>▶</span></button></div></div></div>
+  <div class="game-controls" id="gameControls">
+    <button data-key="left">←</button><button data-key="down">↓</button><button data-key="right">→</button><button data-key="rotate">↻</button>
+  </div>
+  <div class="game-footer"><span>BEST <b id="bestScore">000</b></span><span id="gameHint">USE ARROWS OR TOUCH CONTROLS</span><button id="restartGame">↻ RESTART</button></div>
+ </div>
+</div>
+<script src="app.js"></script>
+</body></html>
